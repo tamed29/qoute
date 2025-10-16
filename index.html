@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Quote Generator Pro | Tamirat Dereje</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>💫 AI Quote Generator Pro</h1>
+      <p class="subtitle">Discover wisdom, humor, and inspiration — powered by creativity ⚡</p>
+      <button id="theme-toggle">🌙</button>
+    </header>
+
+    <main>
+      <div class="quote-box">
+        <p id="quote-text">“Click generate to explore amazing quotes.”</p>
+        <span id="quote-author"></span>
+      </div>
+
+      <div class="controls">
+        <select id="category">
+          <option value="random">🌍 Random</option>
+          <option value="motivation">🔥 Motivation</option>
+          <option value="life">🌿 Life</option>
+          <option value="tech">💻 Tech</option>
+          <option value="funny">😂 Funny</option>
+          <option value="love">❤️ Love</option>
+          <option value="sad">💧 Sad</option>
+          <option value="wisdom">🧠 Wisdom</option>
+        </select>
+
+        <button id="generate-btn">Generate Quote</button>
+      </div>
+
+      <div class="actions">
+        <button id="copy-btn">📋 Copy</button>
+        <button id="share-btn">🐦 Share</button>
+        <button id="save-btn">⭐ Save</button>
+        <button id="show-saved-btn">📚 My Quotes</button>
+      </div>
+
+      <div id="saved-section" class="hidden">
+        <h3>📚 Saved Quotes</h3>
+        <ul id="saved-list"></ul>
+        <button id="clear-saved">🗑️ Clear All</button>
+      </div>
+    </main>
+
+    <footer>
+      <p id="datetime"></p>
+      <p>Crafted with ❤️ by <strong>Tamirat Dereje</strong></p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
