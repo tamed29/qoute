@@ -87,16 +87,4 @@ It’s fast, smooth, and looks stunning on every device 💻📱.
 
 ---
 
-## ⚙️ Installation & Local Setup
-
-You can easily run it locally — no dependencies, no framework needed.
-
-```bash
-# Clone this repository
-git clone https://github.com/tamed29/ai-quote-generator-pro.git
-
-# Navigate to the project folder
-cd ai-quote-generator-pro
-
-# Open it in your browser
-start index.html
+### 💫 “Made with ❤️ by Tamirat Dereje — turning ideas into interactive web experiences.”
