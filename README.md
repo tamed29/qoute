@@ -5,9 +5,9 @@
 
 ---
 
-## 🌟 Overview
+## 🌟 Overview **
 
-**AI Quote Generator Pro** is a beautifully designed, responsive, and feature-packed web app built using **HTML, CSS, and JavaScript**.  
+**AI Quote Generator Pro** is  a beautifully designed, responsive, and feature-packed web app built using **HTML, CSS, and JavaScript**.  
 It delivers powerful quotes across multiple categories — **Motivational**, **Funny**, **Tech**, **Life**, **Love**, **Sad**, and **Wisdom** — each animated smoothly for a seamless user experience.
 
 With dark mode, category selection, favorites saving, and real-time date/time display, this app blends **design, logic, and interactivity** in one perfect project.
@@ -16,7 +16,7 @@ With dark mode, category selection, favorites saving, and real-time date/time di
 
 ---
 
-## 🚀 Live Demo
+## 🚀 Live Demo  *
 
 🔗 **[View Live Project on Vercel](https://your-vercel-link.vercel.app)**  
 *(Replace the link with your actual deployed project URL — e.g. GitHub Pages or Netlify)*
