@@ -1,6 +1,6 @@
 # 💫 AI Quote Generator Pro
 
-> Discover wisdom, humor, and inspiration — powered by creativity ⚡  
+> Discover wisdom, humor, and inspiration — powered by  creativity ⚡  
 > Crafted with ❤️ by **Tamirat Dereje**
 
 ---
