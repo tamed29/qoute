@@ -78,7 +78,7 @@ It’s fast, smooth, and looks  stunning on every device 💻📱.
 
 ## 💡 How It Works
 
-1. **User clicks “Generate Quote”** → A new random quote from the selected category appears.  
+1. **User clicks “Generate Quote”** → A new random quote from the  selected category appears.  
 2. **Theme toggle** → Instantly switches between dark and light mode, saving your preference.  
 3. **Favorite a quote** → Adds it to your local “favorites” list that persists between sessions.  
 4. **Copy button** → Copies the quote to clipboard for sharing anywhere.  
