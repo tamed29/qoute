@@ -1,4 +1,4 @@
-# 💫 AI Quote Generator Pro
+# 💫Pro  AI Quote Generator
 
 > Discover wisdom, humor, and inspiration — powered by  creativity ⚡  
 > Crafted with ❤️ by **Tamirat Dereje**
