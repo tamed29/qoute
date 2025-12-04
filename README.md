@@ -87,4 +87,4 @@ It’s fast, smooth, and looks  stunning on every device 💻📱.
 
 ---
 
-### 💫 “Made with ❤️ by Tamirat Dereje — turning ideas into interactive web experiences.”
+### 💫 “Made with ❤️ by Tamirat Dereje — turning all ideas into interactive web experiences .”
